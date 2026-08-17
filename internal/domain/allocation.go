@@ -40,6 +40,6 @@ func SortByPriority(bs []BookingApplication) {
 		if bs[i].CargoValue != bs[j].CargoValue {
 			return bs[i].CargoValue > bs[j].CargoValue
 		}
-		return bs[i].Declaration.CompletedAt.After(bs[j].Declaration.CompletedAt)
+		return bs[i].Declaration.CompletedAt.Before(bs[j].Declaration.CompletedAt)
 	})
 }
