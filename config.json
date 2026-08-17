@@ -1,0 +1,4 @@
+{
+  "http_addr": ":56186",
+  "worker_interval_s": 30
+}
